@@ -9,7 +9,7 @@ I am a Civil Engineer, Full-Stack Developer, and AI Engineer building computatio
 
 #### Tech Stack
 - **AI Engineering & LLMs:** Multimodal Vision Pipelines, Structured Outputs (Pydantic / Instructor), RAG & Vector Search (`pgvector`), Agentic Tool Calling, Local LLMs (`llama.cpp` / GGUF)
-- **Frontend:** Next.js 16, React, TypeScript, Tailwind CSS, HTML/CSS
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, HTML/CSS
 - **Backend & Engineering Solvers:** Python, FastAPI, PyNiteFEA, ezdxf, Supabase, PostgreSQL
 - **Tools & Deployment:** Git, GitHub, Vercel, Render/Koyeb, Pytest, Vitest
 
