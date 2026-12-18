@@ -1,4 +1,4 @@
-### Hi, I'm [Your Name] 👋
+### Hi 👋
 
 I am a Civil Engineer, Full-Stack Developer, and AI Engineer building computational engineering tools, applied AI vision pipelines, and interactive learning platforms.
 
